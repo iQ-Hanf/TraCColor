@@ -1,0 +1,23 @@
+[project]
+name = "traccolor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "amgnx", email = "niclas.arnhold@informatik.uni-halle.de" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "opencv-python>=5.1.0.95",
+    "pandas>=3.1.2",
+    "scikit-image>=0.26.0",
+    "shapely>=2.2.0",
+]
+
+[project.scripts]
+traccolor = "traccolor:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
