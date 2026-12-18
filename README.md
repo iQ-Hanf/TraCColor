@@ -136,7 +136,7 @@ Each patch object contains:
     - Standard observer: 2°
 
 ## TCCHemp
-The TCCHemp dataset used with TraCColor is available in the [TCCHemp repository](<DATASET_REPOSITORY_URL>).
+The TCCHemp dataset used with TraCColor is available in the [TCCHemp repository](https://doi.org/10.6084/m9.figshare.35394250).
 
 ## License
 The TraCColor source code is released under the MIT License. See the [`LICENSE`](LICENSE) file for details.
@@ -144,4 +144,4 @@ The TraCColor source code is released under the MIT License. See the [`LICENSE`]
 The MIT License applies to the source code only. The dataset and any third-party materials may be subject to separate terms or licenses.
 
 ## Acknowledgements
-This dataset resulted from work funded by the Federal Ministry of Research, Technology and Space (BMFTR); project DiP - iQ-Hanf, part of DiP Saxony-Anhalt Model region of the bioeconomy.
+This software resulted from work funded by the Federal Ministry of Research, Technology and Space (BMFTR); project DiP - iQ-Hanf, part of DiP Saxony-Anhalt Model region of the bioeconomy.
